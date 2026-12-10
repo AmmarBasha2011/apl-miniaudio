@@ -3,7 +3,7 @@
  "package": "miniaudio",
  "version": "1.0.0",
  "title": "مكتبة miniaudio للغة APL",
- "description": "مكتبة miniaudio للغة APL. كلمات عربية للغة APL تلف حزمة miniaudio.",
+ "description": "قراءة الملفات الصوتية وفكّ ترميزها بأسماء عربية: الخلفيات ومواضع التنقّل.",
  "entry": "miniaudio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
